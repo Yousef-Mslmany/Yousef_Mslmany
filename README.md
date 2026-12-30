@@ -66,4 +66,4 @@ Fundamentals-Roadmap/
 ## Contact
 
 **Yousef Mslmany**  
-[LinkedIn](https://www.linkedin.com/in/yousef-mslmany-a977b3299/) · [Email](mailto:mslmanyywsf0@gmail.com) · [GitHub](https://github.com/Yousef-Mslmany)
+[LinkedIn](https://www.linkedin.com/in/yousef-mslmany/) · [Email](mailto:mslmanyywsf0@gmail.com) · [GitHub](https://github.com/Yousef-Mslmany)
